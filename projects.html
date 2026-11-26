@@ -63,16 +63,16 @@
       <p class="toc-label">Contents</p>
       <ol>
         <li><a href="#setu">Setu, my personal AI assistant</a></li>
-        <li><a href="#tng">tng — one content log to rule them all</a></li>
-        <li><a href="#ai-request-triage">AI-based Request Triage</a></li>
         <li><a href="#finnest">FinnEst - Learn Finnish or Estonian using the worlds best parser</a></li>
         <li><a href="#iceye">ICEYE Constellation API &amp; UI</a></li>
+        <li><a href="#ai-request-triage">AI-based Request Triage</a></li>
+        <li><a href="#tng">tng — one content log to rule them all</a></li>
       </ol>
     </nav>
 
     <article class="project" id="setu">
       <h2>Setu, my personal AI assistant</h2>
-      <p class="meta">Personal project · 2026 · In active use</p>
+      <p class="meta">Personal project · Started <time datetime="2026-06-07">7 June 2026</time> · In active use</p>
       <ul class="tags" aria-label="Stack and type">
         <li>Personal AI</li>
         <li>Telegram</li>
@@ -105,10 +105,105 @@
       </p>
     </article>
 
+    <article class="project" id="finnest">
+      <h2>FinnEst - Learn Finnish or Estonian using the worlds best parser</h2>
+      <p class="meta">
+        Personal project · Started <time datetime="2025-11-09">9 November 2025</time> ·
+        <a href="https://github.com/sagarinbabel/finnestdb" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="#" rel="noopener">link coming soon</a>
+      </p>
+      <ul class="tags" aria-label="Stack and type">
+        <li>Webapp</li>
+        <li>Go</li>
+        <li>TypeScript</li>
+        <li>Rust</li>
+        <li>Parser</li>
+      </ul>
+      <h3>Why</h3>
+      <p>
+        I'm learning Finnish; a friend is learning Estonian. Both
+        languages have very few good tools for learners. We were
+        inspired by <a href="https://jpdb.io" target="_blank" rel="noopener">JPDB.io</a>
+        and decided to build our own - partly to have full control over
+        the experience, partly to learn how parsing actually works. If we own the parser, we can improve it. On the roadmap is making the parser improve automatically *hint* - karpathys autoresearch + user input. 
+      </p>
+      <h3>What</h3>
+      <p>
+        FinnEst is a continuously-updated, state-of-the-art parser
+        for Finnish and Estonian, wrapped in a science-based language
+        learning app. Paste in any text; it tracks the words you
+        already know, builds review decks from what's new, and uses
+        spaced repetition to lock things in. Language learning is
+        a passion, so this one is built to scratch a real itch.
+      </p>
+    </article>
+
+    <article class="project" id="iceye">
+      <h2>ICEYE Constellation API &amp; UI</h2>
+      <p class="meta">
+        At ICEYE · Platform work started <time datetime="2021-01">January 2021</time> ·
+        <a href="https://docs.iceye.com/constellation/api/" target="_blank" rel="noopener">API docs</a> ·
+        <a href="https://patents.google.com/?inventor=Sagar+Dubey" target="_blank" rel="noopener">patent application</a> ·
+        <a href="https://www.linkedin.com/posts/natalia-g%C3%B3mez-125869_geoint2024-iceye-ugcPost-7193248809001345025-a0ON" target="_blank" rel="noopener">launch at GEOINT 2024</a>
+      </p>
+      <ul class="tags" aria-label="Stack and type">
+        <li>API</li>
+        <li>Web UI</li>
+        <li>Enterprise</li>
+        <li>Satellites</li>
+      </ul>
+      <h3>Why</h3>
+      <p>
+        ICEYE operates the world's largest commercial SAR satellite
+        constellation. 
+        The interfaces through which customers task,
+        monitor, and retrieve data from that constellation are the
+        product. 
+        Getting them right is critical - because to the end user the interface *is* the constellation.   
+        For governments, insurers, and defense customers alike, these interfaces turn a fleet of satellites into something as easy to use as ordering someting from Amazon.
+      </p>
+      <h3>What</h3>
+      <p>
+        I led the product for both the API and the UI — the two
+        primary surfaces through which the world interacts with the
+        constellation. A patent application is pending on the work.
+      </p>
+    </article>
+
+    <article class="project" id="ai-request-triage">
+      <h2>AI-based Request Triage</h2>
+      <p class="meta">
+        Interview prototype · Started <time datetime="2026-04-30">30 April 2026</time> ·
+        <a href="https://ai-request-triage.vercel.app" target="_blank" rel="noopener">live demo</a> ·
+        <a href="https://ai-request-triage.vercel.app/prototype" target="_blank" rel="noopener">alternate design</a> ·
+        <a href="https://github.com/sagarinbabel/solid-octo-sniffle" target="_blank" rel="noopener">GitHub</a>
+      </p>
+      <ul class="tags" aria-label="Stack and type">
+        <li>Next.js</li>
+        <li>Webapp</li>
+      </ul>
+      <h3>Why</h3>
+      <p>
+        A quick prototype I mocked up for a job interview, based on
+        the conversation with the interviewer. The point was to show
+        how fast you can stand up something AI-driven that delivers
+        real value end-to-end.
+      </p>
+      <h3>What</h3>
+      <p>
+        A tool that triages incoming requests from sales - sorting and
+        ordering them so software and product teams can roadmap against
+        them without the usual manual back-and-forth. The interesting
+        bit is less the model and more the shape of the workflow: turning
+        a noisy inbound stream into something a planning meeting can
+        actually use.
+      </p>
+    </article>
+
     <article class="project" id="tng">
       <h2>tng — one content log to rule them all</h2>
       <p class="meta">
-        Personal project · in progress
+        Personal project · Started <time datetime="2026-04-28">28 April 2026</time> · in progress
       </p>
       <ul class="tags" aria-label="Stack and type">
         <li>iOS</li>
@@ -151,101 +246,6 @@
         The plan is to eventually layer in AI for genuinely useful recommendations grounded in your real consumption history, rather than a platform's idea of what you should engage with next.
       </p>
       <p class="coming-soon">Shipping soon.</p>
-    </article>
-
-    <article class="project" id="ai-request-triage">
-      <h2>AI-based Request Triage</h2>
-      <p class="meta">
-        Interview prototype ·
-        <a href="https://ai-request-triage.vercel.app" target="_blank" rel="noopener">live demo</a> ·
-        <a href="https://ai-request-triage.vercel.app/prototype" target="_blank" rel="noopener">alternate design</a> ·
-        <a href="https://github.com/sagarinbabel/solid-octo-sniffle" target="_blank" rel="noopener">GitHub</a>
-      </p>
-      <ul class="tags" aria-label="Stack and type">
-        <li>Next.js</li>
-        <li>Webapp</li>
-      </ul>
-      <h3>Why</h3>
-      <p>
-        A quick prototype I mocked up for a job interview, based on
-        the conversation with the interviewer. The point was to show
-        how fast you can stand up something AI-driven that delivers
-        real value end-to-end.
-      </p>
-      <h3>What</h3>
-      <p>
-        A tool that triages incoming requests from sales - sorting and
-        ordering them so software and product teams can roadmap against
-        them without the usual manual back-and-forth. The interesting
-        bit is less the model and more the shape of the workflow: turning
-        a noisy inbound stream into something a planning meeting can
-        actually use.
-      </p>
-    </article>
-
-    <article class="project" id="finnest">
-      <h2>FinnEst - Learn Finnish or Estonian using the worlds best parser</h2>
-      <p class="meta">
-        Personal project ·
-        <a href="https://github.com/sagarinbabel/finnestdb" target="_blank" rel="noopener">GitHub</a> ·
-        <a href="#" rel="noopener">link coming soon</a>
-      </p>
-      <ul class="tags" aria-label="Stack and type">
-        <li>Webapp</li>
-        <li>Go</li>
-        <li>TypeScript</li>
-        <li>Rust</li>
-        <li>Parser</li>
-      </ul>
-      <h3>Why</h3>
-      <p>
-        I'm learning Finnish; a friend is learning Estonian. Both
-        languages have very few good tools for learners. We were
-        inspired by <a href="https://jpdb.io" target="_blank" rel="noopener">JPDB.io</a>
-        and decided to build our own - partly to have full control over
-        the experience, partly to learn how parsing actually works. If we own the parser, we can improve it. On the roadmap is making the parser improve automatically *hint* - karpathys autoresearch + user input. 
-      </p>
-      <h3>What</h3>
-      <p>
-        FinnEst is a continuously-updated, state-of-the-art parser
-        for Finnish and Estonian, wrapped in a science-based language
-        learning app. Paste in any text; it tracks the words you
-        already know, builds review decks from what's new, and uses
-        spaced repetition to lock things in. Language learning is
-        a passion, so this one is built to scratch a real itch.
-      </p>
-    </article>
-
-    <article class="project" id="iceye">
-      <h2>ICEYE Constellation API &amp; UI</h2>
-      <p class="meta">
-        At ICEYE ·
-        <a href="https://docs.iceye.com/constellation/api/" target="_blank" rel="noopener">API docs</a> ·
-        <a href="https://patents.google.com/?inventor=Sagar+Dubey" target="_blank" rel="noopener">patent application</a> ·
-        <a href="https://www.linkedin.com/posts/natalia-g%C3%B3mez-125869_geoint2024-iceye-ugcPost-7193248809001345025-a0ON" target="_blank" rel="noopener">launch at GEOINT 2024</a>
-      </p>
-      <ul class="tags" aria-label="Stack and type">
-        <li>API</li>
-        <li>Web UI</li>
-        <li>Enterprise</li>
-        <li>Satellites</li>
-      </ul>
-      <h3>Why</h3>
-      <p>
-        ICEYE operates the world's largest commercial SAR satellite
-        constellation. 
-        The interfaces through which customers task,
-        monitor, and retrieve data from that constellation are the
-        product. 
-        Getting them right is critical - because to the end user the interface *is* the constellation.   
-        For governments, insurers, and defense customers alike, these interfaces turn a fleet of satellites into something as easy to use as ordering someting from Amazon.
-      </p>
-      <h3>What</h3>
-      <p>
-        I led the product for both the API and the UI — the two
-        primary surfaces through which the world interacts with the
-        constellation. A patent application is pending on the work.
-      </p>
     </article>
 
     <a class="writing-highlight" href="https://productmanagement.substack.com/p/coming-back-to-product-management" target="_blank" rel="noopener">
