@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Product and AI consulting | Sagar Dubey</title>
+  <meta name="description" content="Product strategy, AI workflows, working prototypes, and privacy and data retention consulting with Sagar Dubey through Real World Products Oy." />
+  <link rel="canonical" href="https://sagardubey.com/consulting" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Sagar Dubey" />
+  <meta property="og:title" content="Product and AI consulting | Sagar Dubey" />
+  <meta property="og:description" content="Product strategy, AI workflows, working prototypes, and privacy and data retention." />
+  <meta property="og:url" content="https://sagardubey.com/consulting" />
+  <meta name="twitter:card" content="summary" />
+
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark' || t === 'light') {
+          document.documentElement.setAttribute('data-theme', t);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <button class="toggle" type="button" aria-label="Toggle theme" title="Toggle theme" onclick="toggleTheme()">
+    <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1zm0 17a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0v-2a1 1 0 0 1 1-1zM4.22 4.22a1 1 0 0 1 1.42 0l1.41 1.41a1 1 0 0 1-1.41 1.42L4.22 5.64a1 1 0 0 1 0-1.42zm12.73 12.73a1 1 0 0 1 1.41 0l1.42 1.41a1 1 0 0 1-1.42 1.42l-1.41-1.42a1 1 0 0 1 0-1.41zM2 12a1 1 0 0 1 1-1h2a1 1 0 1 1 0 2H3a1 1 0 0 1-1-1zm17 0a1 1 0 0 1 1-1h2a1 1 0 1 1 0 2h-2a1 1 0 0 1-1-1zM4.22 19.78a1 1 0 0 1 0-1.42l1.41-1.41a1 1 0 1 1 1.42 1.41l-1.42 1.42a1 1 0 0 1-1.41 0zm12.73-12.73a1 1 0 0 1 0-1.42l1.41-1.41a1 1 0 1 1 1.42 1.42l-1.42 1.41a1 1 0 0 1-1.41 0z"/></svg>
+    <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.64 13a9 9 0 0 1-11.31 7.95A9 9 0 0 1 11 2.36a7 7 0 0 0 10.64 10.64z"/></svg>
+  </button>
+  <script>
+    function toggleTheme() {
+      var html = document.documentElement;
+      var current = html.getAttribute('data-theme')
+        || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      var next = current === 'dark' ? 'light' : 'dark';
+      html.setAttribute('data-theme', next);
+      try { localStorage.setItem('theme', next); } catch (e) {}
+    }
+  </script>
+
+  <main class="card wide">
+    <p class="back"><a href="index.html">← Home</a></p>
+
+    <h1>Product and AI consulting</h1>
+    <span class="rule" aria-hidden="true"></span>
+    <p class="tagline">I’m Sagar Dubey. I help teams decide what to build and get it into users’ hands.</p>
+
+    <p class="cv-link"><a href="https://www.linkedin.com/in/dubeysagar/" target="_blank" rel="noopener">Connect on LinkedIn →</a></p>
+
+    <section class="work-section" aria-labelledby="services">
+      <h2 id="services">What I can help with</h2>
+      <ul>
+        <li><strong>Product strategy.</strong> Figure out which customer problem to solve, what to build first, and how you’ll tell if it’s working.</li>
+        <li><strong>AI workflows and platforms.</strong> Map a workflow, decide where AI can help, and choose how to build, evaluate, and operate it.</li>
+        <li><strong>Prototypes and pilots.</strong> Turn an idea into something your team or customers can try, then use what you learn to decide what to build next.</li>
+        <li><strong>Privacy, local data and retention.</strong> Over the past year, I’ve consulted on keeping data local, maintaining it over time, and deciding what to keep and for how long. I can help you decide what should stay on your devices or infrastructure, what an outside provider needs to see, and how access, backups and deletion should work.</li>
+      </ul>
+    </section>
+
+    <footer class="work-section">
+      <p><a href="projects.html">See what I’ve built →</a></p>
+      <p>Consulting engagements are through Real World Products Oy, Finland.</p>
+    </footer>
+  </main>
+</body>
+</html>

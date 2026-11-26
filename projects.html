@@ -4,12 +4,12 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Projects — Sagar Dubey</title>
-  <meta name="description" content="Selected projects by Sagar Dubey — TNG (a reading log for everything you read), AI-based request triage, FinnEst, ICEYE Constellation API." />
+  <meta name="description" content="Explore Setu, Sagar Dubey’s personal AI assistant, and projects in reading, request triage, language learning, and satellite tasking." />
 
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Sagar Dubey" />
   <meta property="og:title" content="Projects — Sagar Dubey" />
-  <meta property="og:description" content="Things I've built, and why. Reading log, AI triage, Finnish/Estonian parser, satellite constellation API." />
+  <meta property="og:description" content="Things I've built, and why. A personal AI assistant, a reading log, AI triage, a Finnish and Estonian parser, and a satellite constellation API." />
   <meta property="og:url" content="https://sagardubey.com/projects" />
   <meta property="og:image" content="https://sagardubey.com/og.jpg" />
   <meta property="og:image:width" content="1200" />
@@ -59,26 +59,51 @@
     <h1>Projects</h1>
     <p class="tagline">Things I've built, and why.</p>
 
-    <a class="writing-highlight" href="https://productmanagement.substack.com/p/coming-back-to-product-management" target="_blank" rel="noopener">
-      <img class="writing-highlight-cover" src="assets/coming-back-to-pm.jpg" alt="Coming Back to Product Management in 2026 — essay cover" />
-      <div class="writing-highlight-body">
-        <p class="writing-highlight-label">Latest essay</p>
-        <h2>Coming Back to Product Management in 2026</h2>
-        <p class="writing-highlight-dek">Maximalist prototypes, developing intuition, remembering to hydrate — a generalist PM's field notes after one focused week with the latest models.</p>
-        <p class="writing-highlight-quote">&ldquo;You don't need to scrap your skills. You need to mold them.&rdquo;</p>
-        <p class="writing-highlight-cta">Read on Real World Product Management →</p>
-      </div>
-    </a>
-
     <nav class="toc" aria-label="Project list">
       <p class="toc-label">Contents</p>
       <ol>
+        <li><a href="#setu">Setu, my personal AI assistant</a></li>
         <li><a href="#tng">tng — one content log to rule them all</a></li>
         <li><a href="#ai-request-triage">AI-based Request Triage</a></li>
         <li><a href="#finnest">FinnEst - Learn Finnish or Estonian using the worlds best parser</a></li>
         <li><a href="#iceye">ICEYE Constellation API &amp; UI</a></li>
       </ol>
     </nav>
+
+    <article class="project" id="setu">
+      <h2>Setu, my personal AI assistant</h2>
+      <p class="meta">Personal project · 2026 · In active use</p>
+      <ul class="tags" aria-label="Stack and type">
+        <li>Personal AI</li>
+        <li>Telegram</li>
+        <li>Python</li>
+        <li>SQLite</li>
+      </ul>
+
+      <h3>Why</h3>
+      <p>
+        My notes, calendar, reading and language study all lived in different places.
+        I wanted one place to ask what I’d done, what I’d planned, and what I could
+        realistically do next, with answers I could trace back to my own records.
+      </p>
+
+      <h3>What</h3>
+      <p>
+        Setu gives me one Telegram chat for my calendar, study, notes and tasks.
+        I can send a voice note, look up a decision I made weeks ago, or ask what
+        to study today. For a study plan it can pull together what I’ve worked on
+        recently and where I have time in my calendar.
+      </p>
+
+      <h3>How it handles my data</h3>
+      <p>
+        I keep structured records in a private database and my notes in Obsidian.
+        Code handles exact jobs like counting and looking up records. I use AI to
+        interpret messy input and explain what it found. I limit the context sent
+        to outside models, and Setu asks before making changes like adding a
+        calendar event.
+      </p>
+    </article>
 
     <article class="project" id="tng">
       <h2>tng — one content log to rule them all</h2>
@@ -222,6 +247,17 @@
         constellation. A patent application is pending on the work.
       </p>
     </article>
+
+    <a class="writing-highlight" href="https://productmanagement.substack.com/p/coming-back-to-product-management" target="_blank" rel="noopener">
+      <img class="writing-highlight-cover" src="assets/coming-back-to-pm.jpg" alt="Coming Back to Product Management in 2026 — essay cover" />
+      <div class="writing-highlight-body">
+        <p class="writing-highlight-label">Latest essay</p>
+        <h2>Coming Back to Product Management in 2026</h2>
+        <p class="writing-highlight-dek">Maximalist prototypes, developing intuition, remembering to hydrate — a generalist PM's field notes after one focused week with the latest models.</p>
+        <p class="writing-highlight-quote">&ldquo;You don't need to scrap your skills. You need to mold them.&rdquo;</p>
+        <p class="writing-highlight-cta">Read on Real World Product Management →</p>
+      </div>
+    </a>
   </main>
 </body>
 </html>
