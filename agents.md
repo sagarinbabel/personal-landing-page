@@ -60,7 +60,7 @@ recently had the tools for.
 - **What he wants to be doing:** product strategy, AI deployment
   pipelines, AI orchestration, and product processes for AI-native
   organisations.
-- **Booking:** https://calendar.app.google/69H8YCoThzjbnme59
+- **Contact for roles and consulting:** see the [Work with me page](https://sagardubey.com/work).
 - See https://sagardubey.com/work for the full pitch.
 
 ## What Sagar does
