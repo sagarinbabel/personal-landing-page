@@ -60,6 +60,7 @@ recently had the tools for.
 - **What he wants to be doing:** product strategy, AI deployment
   pipelines, AI orchestration, and product processes for AI-native
   organisations.
+- **Booking:** [Book a 30-minute intro call](https://calendar.google.com/calendar/appointments/schedules/AcZssZ2m2LTQyWLNF1_mtNVG9uuskHdreduBYFGc3gMO5pWZIwpKuwltL0M_DDS9VW8HihGNIsmQSUxR).
 - **Contact for roles and consulting:** see the [Work with me page](https://sagardubey.com/work).
 - See https://sagardubey.com/work for the full pitch.
 
